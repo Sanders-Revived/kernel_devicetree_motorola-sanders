@@ -72,7 +72,8 @@
 	    nxp,pnxxx-ven-inv-polarity = <0>;
 
 	    pinctrl-names = "default";
-	    pinctrl-0=<&nfc_irq_default &nfc_pwr_default &nfc_firm_default>;
+	    pinctrl-0 = <&nfc_irq_default &nfc_pwr_default
+			 &nfc_firm_default &nfc_refclk_default>;
 
 	    qcom,clk-gpio = <&pm8953_gpios 2 0x00>;
 	    qcom,clk-src = "BBCLK2";
